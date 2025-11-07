@@ -1,4 +1,218 @@
-<!DOCTYPE html>
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Página Principal — Wiki+</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <!-- Link de pular para o conteúdo: acessibilidade -->
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="topbar" role="banner">
+      <div class="logo">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/6/63/Wikipedia-logo.png"
+          width="180"
+          height="auto"
+          alt="Logo do site Wiki+"
+        />
+      </div>
+
+      <form class="search" role="search" aria-label="Pesquisar artigo">
+        <label class="sr-only" for="q">Pesquisar</label>
+        <input id="q" name="q" type="search" placeholder="Pesquisar artigos…" />
+        <button type="submit" aria-label="Enviar pesquisa">Buscar</button>
+      </form>
+    </header>
+
+    <div class="bar" aria-hidden="true"></div>
+
+    <div class="content" id="conteudo">
+      <!-- Navegação lateral (categorias, índices, etc.) -->
+      <nav class="sidebar" aria-label="Seções e links úteis">
+        <h2 class="sidebar-title">Explorar</h2>
+        <ul>
+          <li><a href="#">Página Principal</a></li>
+          <li><a href="#">Artigos em destaque</a></li>
+          <li><a href="#">Portais</a></li>
+          <li><a href="#">Contribuir</a></li>
+          <li><a href="#">Sobre</a></li>
+        </ul>
+
+        <h3 class="sidebar-subtitle">Categorias</h3>
+        <ul>
+          <li><a href="#">História</a></li>
+          <li><a href="#">Ciência</a></li>
+          <li><a href="#">Tecnologia</a></li>
+          <li><a href="#">Cultura</a></li>
+          <li><a href="#">Geografia</a></li>
+        </ul>
+      </nav>
+
+      <!-- Conteúdo principal -->
+      <main class="main" role="main">
+        <article
+          class="article"
+          itemscope
+          itemtype="https://schema.org/Article"
+        >
+          <header class="article-header">
+            <h1 class="article-title" itemprop="headline">Teatro Amazonas</h1>
+            <p class="article-meta">
+              Atualizado em <time datetime="2025-11-07">7 nov 2025</time> ·
+              <a href="#referencias">Referências</a>
+            </p>
+          </header>
+
+          <!-- Infobox ao estilo Wikipedia -->
+          <aside class="infobox" aria-label="Resumo do artigo">
+            <figure>
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/7/76/03_-_Teatro_Amazonas.jpg"
+                alt="Fachada do Teatro Amazonas em Manaus"
+              />
+              <figcaption>Fachada principal do Teatro Amazonas</figcaption>
+            </figure>
+            <dl>
+              <dt>Localização</dt>
+              <dd>Manaus, Amazonas, Brasil</dd>
+              <dt>Inauguração</dt>
+              <dd>1896</dd>
+              <dt>Estilo</dt>
+              <dd>Eclético com elementos neoclássicos</dd>
+              <dt>Uso</dt>
+              <dd>Casa de ópera e teatro</dd>
+            </dl>
+          </aside>
+
+          <section id="introducao" aria-labelledby="h-introducao">
+            <h2 id="h-introducao">Introdução</h2>
+            <p>
+              O <strong>Teatro Amazonas</strong> é um dos símbolos culturais do
+              Brasil, construído no auge do ciclo da borracha. É reconhecido por
+              sua cúpula multicolorida e pela rica programação artística.
+            </p>
+          </section>
+
+          <section id="historia" aria-labelledby="h-historia">
+            <h2 id="h-historia">História</h2>
+            <p>
+              Sua construção iniciou na década de 1880 e envolveu materiais e
+              artistas europeus. O teatro passou por períodos de intensa
+              atividade e também de retração, sendo revitalizado ao longo do
+              século XX.
+            </p>
+
+            <figure class="full">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/01_-_teatro_Amazonas.jpg/250px-01_-_teatro_Amazonas.jpg"
+                alt="Interior do Teatro Amazonas com o lustre central"
+              />
+              <figcaption>Interior do teatro com o lustre central.</figcaption>
+            </figure>
+          </section>
+
+          <section id="arquitetura" aria-labelledby="h-arquitetura">
+            <h2 id="h-arquitetura">Arquitetura</h2>
+            <p>
+              O edifício combina <em>estilos europeus</em> com adaptações
+              amazônicas. A cúpula é revestida por milhares de escamas de
+              cerâmica.
+            </p>
+
+            <table aria-label="Materiais e origem" class="table">
+              <thead>
+                <tr>
+                  <th>Elemento</th>
+                  <th>Material</th>
+                  <th>Origem</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Cúpula</td>
+                  <td>Cerâmica vitrificada</td>
+                  <td>Europa</td>
+                </tr>
+                <tr>
+                  <td>Palco</td>
+                  <td>Madeira</td>
+                  <td>Brasil</td>
+                </tr>
+                <tr>
+                  <td>Assentos</td>
+                  <td>Madeira e tecido</td>
+                  <td>Europa/Brasil</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+
+          <section id="programacao" aria-labelledby="h-programacao">
+            <h2 id="h-programacao">Programação cultural</h2>
+            <p>
+              Atualmente, recebe óperas, concertos, teatro e eventos como o
+              Festival de Ópera.
+            </p>
+            <ul>
+              <li>Óperas e concertos sinfônicos</li>
+              <li>Teatro e dança</li>
+              <li>Mostras e festivais</li>
+            </ul>
+          </section>
+
+          <section id="ver-tambem" aria-labelledby="h-ver-tambem">
+            <h2 id="h-ver-tambem">Veja também</h2>
+            <ul>
+              <li><a href="#">Encontro das Águas</a></li>
+              <li><a href="#">Centro Histórico de Manaus</a></li>
+            </ul>
+          </section>
+
+          <section id="referencias" aria-labelledby="h-referencias">
+            <h2 id="h-referencias">Referências</h2>
+            <ol>
+              <li>Secretaria de Cultura do Amazonas — Dossiês históricos.</li>
+              <li>Arquivos municipais — Registros de restauro.</li>
+            </ol>
+          </section>
+
+          <footer class="article-footer">
+            <nav aria-label="Navegação do artigo">
+              <a href="#conteudo">Voltar ao topo</a>
+            </nav>
+          </footer>
+        </article>
+      </main>
+
+      <!-- Âncoras do artigo (TOC) -->
+      <aside class="anchors" aria-label="Neste artigo">
+        <h2>Neste artigo</h2>
+        <ul>
+          <li><a href="#introducao">Introdução</a></li>
+          <li><a href="#historia">História</a></li>
+          <li><a href="#arquitetura">Arquitetura</a></li>
+          <li><a href="#programacao">Programação cultural</a></li>
+          <li><a href="#ver-tambem">Veja também</a></li>
+          <li><a href="#referencias">Referências</a></li>
+        </ul>
+      </aside>
+    </div>
+
+    <footer class="footer" role="contentinfo">
+      <p>
+        Conteúdo disponível sob licença CC BY-SA ·
+        <a href="#">Política de privacidade</a> ·
+        <a href="#">Sobre o Wiki+</a>
+      </p>
+    </footer>
+  </body>
+</html>
+
+<!-- <!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
@@ -41,4 +255,4 @@
 
     </div>
 </body>
-</html>
+</html> -->
